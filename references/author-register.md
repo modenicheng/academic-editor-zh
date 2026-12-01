@@ -22,7 +22,7 @@
 | 语气 | 平实克制是底线；一定程度的第一人称立场表达可接受 | 营销腔、宣传腔、自谦过头（见 [defensive-writing.md](defensive-writing.md)） |
 | 学科惯例 | 工程类多用无主句和被动，人文类多用 `本文认为` | 与投稿期刊的明确规范冲突（以期刊投稿指南为准） |
 
-中文规范层面的依据：GB/T 7713.1 和 CY/T 118—2015 要求文字简练、术语全文统一、符合国家通用语言文字规范，对人称、语态、语气没有强制条款；高校学位论文细则普遍要求"避免文学性质的带感情色彩的非学术性词语"。也就是说，语体域的下限是"书面、客观、无口语和宣传腔"，上限没有规定，作者选择空间很大。
+中文规范层面的依据：GB/T 7713.1 和 CY/T 118—2015 要求文字简练、术语全文统一、符合国家通用语言文字规范，对人称、语态、语气没有强制条款；部分高校学位论文细则（如石河子大学）明确要求"避免文学性质的带感情色彩的非学术性词语"，是否普遍如此未核实。也就是说，语体域的下限是"书面、客观、无口语和宣传腔"，上限没有规定，作者选择空间很大。
 
 ## 询问还是直接改
 
@@ -71,13 +71,6 @@
 - 句子级规则（[chinese-academic-style.md](chinese-academic-style.md)）和去黑话（[anti-calques-and-jargon.md](anti-calques-and-jargon.md)）都是"超出语体域才改"的规则，不是"改成某种标准文风"的规则。执行时以本文件的语体域为界。
 - 读者变更导致的语体调整（例如从同僚读者改为交叉学科读者）走 [audience-profile.md](audience-profile.md) 的 `[待确认-读者]` 流程，先问作者。
 
-## 来源
+## 来源说明
 
-- 编辑分级（developmental / line / copyediting）与 copyeditor 不逐行重写的边界：[EFA Editorial Service Definitions](https://www.the-efa.org/editorial-services-definitions/)；[The Copyeditor's Handbook ch.1](http://www.ucpress.edu/books/pages/8429/8429.Ch01.pdf)，含"作者持续使用可接受的不同形式时，允许偏离 house style"。
-- over-editing 定义：[Merriam-Webster](https://www.merriam-webster.com/dictionary/overediting)，引 Dessauer"用自己口味取代作者的"。
-- 作者声音可被读者识别：[Matsuda, Identity in Written Discourse](https://www.cambridge.org/core/journals/annual-review-of-applied-linguistics/article/abs/identity-in-written-discourse/E3B907B38185BAF2E55A558A421DBCE3)。
-- 第一人称与语态：[APA Style Blog](https://apastyle.apa.org/blog/first-person-myth)；Wiley-Blackwell 风格指南"跟随作者偏好"经 [JJET 论文](https://www.jstage.jst.go.jp/article/jjet/45/1/45_44078/_pdf/-char/ja) 引述。
-- author query 制度：CMOS 17th §2.70；[AMA Manual §6.2.1](http://www.amamanualofstyle.com/fileasset/files/quizzes/2013_03_answers_AuthorEditorRelasionship.pdf)。
-- 中文规范：[GB/T 7713.1-2006](https://www.xxmu.edu.cn/qks/GB_T7713.1-2006.pdf)（2025 版已发布，未读到全文是否新增语体条款）；[CY/T 118—2015](https://cbimg.cnki.net/Editor/2023/0102/ssxf/a1b211e6-2e05-4b79-b107-89848c6084e4.pdf)；[石河子大学学位论文规范](https://sem.shzu.edu.cn/2025/0411/c14822a218188/page.htm)。
-- AI 趋同：[Doshi & Hauser, Science Advances 2024](https://discovery.ucl.ac.uk/id/eprint/10195027/)；AI 腔特征：[IEEE ComSoc CTN](https://www.comsoc.org/publications/ctn/ink-algorithms-writing-age-ai)。
-- 未核实项："营销腔"无学术写作专门定义；"档案学通讯"的第一人称主张为讲座转述，非该刊书面规范。
+本文件的规则依据编辑行业惯例、写作研究和中文规范三类资料，文献清单见 [sources.md](sources.md)。证据边界：编辑伦理部分（保留作者声音、author query 制度）有行业指南和风格手册支撑；中文语体规范只有底线要求（书面、客观、术语统一），上限无规定，语体域表中的"保留 / 必改"划分是依据这些底线和高校规范整理的；"营销腔"无学术写作专门定义。

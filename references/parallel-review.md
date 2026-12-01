@@ -5,21 +5,21 @@
 ## 什么时候用
 
 - 全文或整章级审稿、深度改稿。
-- 用户只要求审稿、不改稿，且文稿超过若干页。
+- 用户只要求审稿、不改稿，且文稿长到主 agent 一次难以通读。
 
 不用的情况：局部润色、用户只问某个具体问题、文稿很短（主 agent 一遍能读完）。
 
 ## 审稿角色
 
-每个角色独立读全文，只从自己的类别出发。默认六个，可按文稿类型裁剪：
+每个角色独立读全文，只从自己的类别出发。默认六个，可按文稿类型裁剪。第三列是该角色要读的规则文件，缺一个就会漏一类扫描：
 
 | 角色 | 扫描内容 | 对应规则文件 |
 |---|---|---|
-| 语言句法 | 长句、抽象名词链、指代不清、中英混杂、翻译腔、AI 套路 | [chinese-academic-style.md](chinese-academic-style.md) |
+| 语言句法 | 过载长句、抽象名词链、指代不清、中英混杂、翻译腔、AI 套路 | [chinese-academic-style.md](chinese-academic-style.md)、[anti-calques-and-jargon.md](anti-calques-and-jargon.md)（翻译腔与英文直译部分） |
 | 防御性写作 | 免责声明、自我削弱、预先辩解、过度对冲、划界泛滥 | [defensive-writing.md](defensive-writing.md) |
 | 工程污染 | 内部代号、代码标识符、字段名、错误码、配置项、工作手册语气 | [project-pollution.md](project-pollution.md) |
-| 术语与引用 | 缩写首次定义、术语一致、图表引用、`label`/`ref` | [latex-integrity.md](latex-integrity.md) |
-| 严格评审 | 论证闭环、贡献定位、证据充分性、比较公平性、结论边界 | [review-protocol.md](review-protocol.md) |
+| 术语与引用 | 缩写首次定义、术语一致、图表引用、`label`/`ref` | [global-maps.md](global-maps.md) 第 1 节（术语表）、[anti-calques-and-jargon.md](anti-calques-and-jargon.md)（英文原词处理）、[latex-integrity.md](latex-integrity.md)（交叉引用） |
+| 严格评审 | 论证五环节、贡献定位、证据充分性、比较公平性、结论边界 | [review-protocol.md](review-protocol.md) |
 | 读者适配 | 背景解释量、术语可及性、图表自足性、分层入口 | [audience-profile.md](audience-profile.md) |
 
 "重复与结构"不单列角色，由主 agent 在复核阶段用全局地图（[global-maps.md](global-maps.md)）处理，因为重复判断需要跨章对比，单个 subagent 读一遍的重复判断不如主 agent 拿着重复地图判断可靠。
@@ -40,8 +40,8 @@
 
 - 位置写到节号或行号，能定位。
 - 原文摘录能唯一匹配的片段，不要太长。
-- 建议动作只能从：`删除 / 保留 / 降级 / 重写 / 合并 / 拆分 / 移附录 / 待确认` 中选。
-- 建议改写给可直接使用的版本；若信息不足，写 `[待确认]` 并说明缺什么。
+- 建议动作只能从：`删除 / 保留 / 降级 / 重写 / 合并 / 拆分 / 移附录 / 待确认` 中选。同一问题多种动作都可行时，按 `删除 → 合并 → 降级 → 移附录 → 重写` 的顺序给建议，不把补充说明类动作作为首选。
+- 建议改写给可直接使用的版本；若信息不足，写 `[待确认]` 并说明缺什么。改写不得补造原文没有的数据或结论。
 - 风险写明修改可能影响的方面（事实、引用、作者风格、读者理解）。
 
 不要为了凑数量制造问题。没有问题的类别返回空表。

@@ -68,7 +68,7 @@
 
 不佳：我们认为结果可能在一定程度上有所改善。
 
-改：结果改善了约 3 个百分点（若数据支持）；或：结果有改善趋势，但样本量不足以达到统计显著。
+改：结果有改善趋势，但样本量不足以达到统计显著。（若原文数据支持"约 3 个百分点"这类具体数字，才可以写数字；改写不补造原文没有的数据。）
 
 ### 3. 否定改肯定
 
@@ -78,9 +78,11 @@ Strunk & White：not 只用于否认或对照，不做遁词。
 
 改：该模块只包含两个线性层。
 
-不佳：实验没有观察到显著差异。
+不佳：该方案并非不可行。
 
-改：两组结果差异在置信区间内。
+改：该方案可行。
+
+注意边界：这条规则只改措辞，不改证据陈述。像"未观察到显著差异"这样的句子是对检验结果的陈述，不是遁词，不能改成听起来更像肯定的句子。例如"两组差异的 95% 置信区间包含 0"是对同一结果的精确表述，可以改；"两组结果没有差异"则改变了结论，不能改。拿不准时保留原句。
 
 ### 4. 集中，不散布
 
@@ -104,16 +106,6 @@ Strunk & White：not 只用于否认或对照，不做遁词。
 - 评审视角的检查（"限制是否集中且必要"）在 [review-protocol.md](review-protocol.md)。
 - 读者影响限定的写法：审稿人读者需要限制节覆盖最可能被攻击的点；决策者读者需要把限制改写为适用条件放在结论附近。见 [audience-profile.md](audience-profile.md)。
 
-## 来源
+## 来源说明
 
-本文件规则参考了以下来源；中文语境下"过度对冲/防御性写作"尚无权威教材或期刊指南使用该术语，中文证据限于模糊限制语研究、标题谦虚词的编辑规范与社区项目。
-
-- MLA Style Center, [Overhedging](https://style.mla.org/overhedging/)：over-hedging 的命名与删改示例。
-- Hyland (2005) 的 hedges/boosters 框架，经 [学术写作的互动式话语策略](https://jss.usst.edu.cn/html/2018/2/20180207.htm) 转引；原书未直接查阅。
-- Springer Nature 编辑提示 [Get rid of overstatements and apologies](https://resource-cms.springernature.com/springer-cms/rest/v1/content/16138586/data/v2)。
-- OUP, [What makes a study limitation?](https://academic.oup.com/rescon/article/1/4/vmag186/8885755)：局限悖论，作者预期批评写泛化局限、审稿人又期待挑出更多。
-- 《中国社会科学报》[做善于"自曝其短"的研究者](https://www.cssn.cn/skgz/bwyc/202505/t20250528_5876090.shtml)：局限应如实完整，与引言、讨论呼应。
-- Scope / delimitation / limitation 的区分参考 [manuelgarcia.info](https://manuelgarcia.info/guides/research/guide/scope-vs-delimitations-vs-limitations)（非权威来源，仅作分类线索）。
-- 标题谦虚词作为冗余词：[科技论文英文标题中冗误词的处理](https://www.cjstp.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=2485)。
-- AI 生成文本对 hedge 的高度依赖：[Engagement strategies in human-written and AI-generated academic essays](https://www.sciencedirect.com/science/article/pii/S2215039025000219)。
-- 触发句式表参考社区项目 [anti-defensive-writing-skill](https://github.com/Smoothsailing0/anti-defensive-writing-skill)（非学术出版，仅作线索）。
+本文件规则依据英文写作圈的 hedging / over-hedging 文献、中文学术语研究、期刊编辑提示三类资料，文献清单见 [sources.md](sources.md)。证据边界：中文语境下"过度对冲 / 防御性写作"尚无权威教材或期刊指南使用该术语，中文证据限于模糊限制语研究、标题谦虚词的编辑规范与社区项目；触发句式表部分来自非学术出版的社区项目，仅作线索。
